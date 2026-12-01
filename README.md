@@ -46,7 +46,8 @@ code/
   carbon_aware_v10_p2b.ipynb      the notebook that produced every result (run v10_p2b)
   carbon_aware_v10_p2b.py         the same notebook as a percent-format script (# %% cells)
   build_notebook.py               converts the .py into the .ipynb
-  make_figures.py                 draws the final figures from the result tables
+  make_figures.py                 earlier draft of the figure script (superseded by make_manuscript_figures.py)
+  make_manuscript_figures.py      draws every figure of the article (Figure_1 ... Figure_9, Figure_A1)
   uc_lib.py, uc_run.py            independent unit-commitment check (manuscript Sections 4.4, 5.9)
   acme_lib.py, acme_run.py        real-workload check with the AcmeTrace Seren trace (Sections 4.4, 5.10)
   get_acmetrace.sh                fetches AcmeTrace at the pinned commit and verifies its SHA-256
@@ -59,7 +60,8 @@ data/
 results/
   run_metadata.json               configuration, stage timestamps, SHA-256 of every result file
   tables/                         32 CSV tables
-  figures/                        9 figures, each as vector PDF and PNG
+  figures/                        9 diagnostic figures written by the notebook (PDF and PNG)
+  figures_manuscript/             the article's figures, numbered as in the article (vector PDF and 600-dpi PNG)
   raw/                            Sobol designs and per-run outputs
   checks/                         unit-commitment and real-workload result rows and summaries
 ```
@@ -153,6 +155,7 @@ bash code/get_acmetrace.sh          # clones AcmeTrace into data/AcmeTrace (not 
 python code/uc_run.py               # resumable; appends to results/checks/uc_rows.csv
 python code/acme_run.py             # resumable; appends to results/checks/acme_rows.csv
 python code/summarize_checks.py     # writes uc_summary.csv, acme_summary.csv, acme_summary_long.csv
+python code/make_manuscript_figures.py   # writes results/figures_manuscript/ (downloads the DE/GB traces for Fig. 3)
 ```
 
 Both run scripts skip rows already present, so delete the CSV to start over.
