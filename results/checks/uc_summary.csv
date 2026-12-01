@@ -1,0 +1,7 @@
+grid,share,S_uc_ACI,S_uc_MEF,S_pl_ACI,S_pl_MEF,MEF>ACI (UC),MEF>=0 (UC),ratio UC/planner MEF
+Jawa_Bali,0.005,0.94,9.68,0.41,11.39,True,True,0.85
+Jawa_Bali,0.02,0.91,9.97,0.85,11.57,True,True,0.86
+Jawa_Bali,0.05,0.94,9.39,1.8,11.42,True,True,0.82
+Sumatera,0.005,-1.75,7.0,-1.57,7.04,True,True,0.99
+Sumatera,0.02,-2.63,6.44,-2.37,6.45,True,True,1.0
+Sumatera,0.05,-4.25,3.91,-4.08,3.87,True,True,1.01
