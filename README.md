@@ -40,7 +40,6 @@ README.md                         this file
 LICENSE                           MIT licence (code)
 LICENSES/MIT.txt, CC-BY-4.0.txt   licence texts (code: MIT; data and results: CC BY 4.0)
 CITATION.cff                      citation metadata
-.zenodo.json                      Zenodo deposit metadata
 requirements.txt                  Python packages
 SHA256SUMS.txt                    SHA-256 checksum of every file in this record
 code/
