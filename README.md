@@ -2,7 +2,7 @@
 
 This record contains the simulation code, input data and complete results for the article:
 
-> D. Irawan, Sudarmaji, I. Samsudin, *Model-based marginal emission signals for carbon-aware scheduling of computing load on coal-dominated island grids: a regime map with unit-commitment and real-workload checks*, manuscript submitted for publication (2026).
+> D. Irawan, Sudarmaji, I. Samsudin, *Carbon-aware scheduling of data center workloads on coal-dominated island grids: marginal versus average emission signals, with unit-commitment and real-workload checks*, manuscript submitted for publication (2026).
 
 **Authors**
 
@@ -48,6 +48,7 @@ code/
   build_notebook.py               converts the .py into the .ipynb
   make_figures.py                 earlier draft of the figure script (superseded by make_manuscript_figures.py)
   make_manuscript_figures.py      draws every figure of the article (Figure_1 ... Figure_9, Figure_A1)
+  make_graphical_abstract.py      draws the graphical abstract from the result rows of the checks
   uc_lib.py, uc_run.py            independent unit-commitment check (manuscript Sections 4.4, 5.9)
   acme_lib.py, acme_run.py        real-workload check with the AcmeTrace Seren trace (Sections 4.4, 5.10)
   get_acmetrace.sh                fetches AcmeTrace at the pinned commit and verifies its SHA-256
@@ -156,6 +157,7 @@ python code/uc_run.py               # resumable; appends to results/checks/uc_ro
 python code/acme_run.py             # resumable; appends to results/checks/acme_rows.csv
 python code/summarize_checks.py     # writes uc_summary.csv, acme_summary.csv, acme_summary_long.csv
 python code/make_manuscript_figures.py   # writes results/figures_manuscript/ (downloads the DE/GB traces for Fig. 3)
+python code/make_graphical_abstract.py   # writes results/figures_manuscript/Graphical_abstract.*
 ```
 
 Both run scripts skip rows already present, so delete the CSV to start over.
