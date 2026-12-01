@@ -1,4 +1,4 @@
-# Carbon-aware scheduling on coal-dominated island grids - code, data and results (v1.1.0)
+# Carbon-aware scheduling on coal-dominated island grids - code, data and results (v1.2.0)
 
 This record contains the simulation code, input data and complete results for the article:
 
@@ -51,6 +51,7 @@ code/
   make_graphical_abstract.py      draws the graphical abstract from the result rows of the checks
   uc_lib.py, uc_run.py            independent unit-commitment check (manuscript Sections 4.4, 5.9)
   acme_lib.py, acme_run.py        real-workload check with the AcmeTrace Seren trace (Sections 4.4, 5.10)
+  acme_delay.py                   added waiting time per job for every real-trace schedule (Section 5.10)
   get_acmetrace.sh                fetches AcmeTrace at the pinned commit and verifies its SHA-256
   summarize_checks.py             rebuilds the summary tables of both checks from their result rows
 data/
@@ -155,6 +156,7 @@ pip install -r requirements.txt
 bash code/get_acmetrace.sh          # clones AcmeTrace into data/AcmeTrace (not redistributed here)
 python code/uc_run.py               # resumable; appends to results/checks/uc_rows.csv
 python code/acme_run.py             # resumable; appends to results/checks/acme_rows.csv
+python code/acme_delay.py           # writes results/checks/acme_delay_rows.csv (delay per schedule)
 python code/summarize_checks.py     # writes uc_summary.csv, acme_summary.csv, acme_summary_long.csv
 python code/make_manuscript_figures.py   # writes results/figures_manuscript/ (downloads the DE/GB traces for Fig. 3)
 python code/make_graphical_abstract.py   # writes results/figures_manuscript/Graphical_abstract.*

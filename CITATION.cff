@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software or data, please cite the article and this record."
 title: "Carbon-aware scheduling on coal-dominated island grids: code, data and results"
-version: 1.1.0
+version: 1.2.0
 date-released: 2026-12-01
 license: MIT
 type: software
